@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sliding Puzzle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <button id="startBtn">Bắt đầu</button>
+  <div class="game-area">
+    <div id="board" class="board"></div>
+    <div class="side-panel">
+      <div class="timer-box"><h3>Đồng Hồ</h3><h1 id="timer">00:00</h1></div>
+      <div class="guide">
+        <h4>Hướng Dẫn Di Chuyển</h4>
+        <div class="guide-box">
+          <button class="key" disabled>↑</button>
+          <div class="middle-row">
+            <button class="key" disabled>←</button>
+            <button class="key" disabled>↓</button>
+            <button class="key" disabled>→</button>
+          </div>
+          <button class="key" disabled>W</button>
+          <div class="wasd-row">
+            <button class="key" disabled>A</button>
+            <button class="key" disabled>S</button>
+            <button class="key" disabled>D</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="history">
+    <h3>Lịch Sử Lượt Chơi</h3>
+    <table>
+      <thead><tr><th>#</th><th>Bước Đi</th><th>Thời Gian</th></tr></thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
